@@ -1,0 +1,11 @@
+C:\Users\farha\Desktop\c#\bank account\bank account\bin\Debug\bank account.exe.config
+C:\Users\farha\Desktop\c#\bank account\bank account\bin\Debug\bank account.exe
+C:\Users\farha\Desktop\c#\bank account\bank account\bin\Debug\bank account.pdb
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank account.csproj.AssemblyReference.cache
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank_account.Form1.resources
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank_account.Properties.Resources.resources
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank account.csproj.GenerateResource.cache
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank account.csproj.CoreCompileInputs.cache
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank account.exe
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank account.pdb
+C:\Users\farha\Desktop\c#\bank account\bank account\obj\Debug\bank account.exe.config
