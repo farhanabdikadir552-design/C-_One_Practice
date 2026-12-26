@@ -1,0 +1,11 @@
+C:\Users\farha\Desktop\c#\crud\crud\bin\Debug\crud.exe.config
+C:\Users\farha\Desktop\c#\crud\crud\bin\Debug\crud.exe
+C:\Users\farha\Desktop\c#\crud\crud\bin\Debug\crud.pdb
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.csproj.AssemblyReference.cache
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.Form1.resources
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.Properties.Resources.resources
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.csproj.GenerateResource.cache
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.csproj.CoreCompileInputs.cache
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.exe
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.pdb
+C:\Users\farha\Desktop\c#\crud\crud\obj\Debug\crud.exe.config
